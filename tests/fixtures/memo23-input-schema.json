@@ -1,0 +1,191 @@
+{
+  "$comment": "memo23/linkedin-company-employees-scraper 的 build inputSchema 原样快照（buildId k1j7cLy3iGcV2rsPN）。抓取时间 2026-12-01；只保留字段名/类型/required，去掉冗长的 description。用途：让「托管找人」的输入能在本地被真实 schema 校验挡住，而不是等上游 400。",
+  "buildId": "k1j7cLy3iGcV2rsPN",
+  "type": "object",
+  "required": [],
+  "properties": {
+    "profileScraperMode": {
+      "type": "string",
+      "enum": [
+        "Short",
+        "Full",
+        "Full + email search"
+      ],
+      "editor": "select"
+    },
+    "companies": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "companySearchTerms": {
+      "type": "object",
+      "editor": "json"
+    },
+    "targetTitles": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "seniorityFilter": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "editor": "select"
+    },
+    "location": {
+      "type": "string",
+      "editor": "textfield"
+    },
+    "maxItems": {
+      "type": "integer"
+    },
+    "maxItemsPerCompany": {
+      "type": "integer"
+    },
+    "companyBatchMode": {
+      "type": "string",
+      "enum": [
+        "all_at_once",
+        "one_by_one"
+      ],
+      "editor": "select"
+    },
+    "startPage": {
+      "type": "integer"
+    },
+    "takePages": {
+      "type": "integer"
+    },
+    "seniorityLevelIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "functionIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "pastJobTitles": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "schools": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "industryIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "companyHeadcount": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "yearsAtCurrentCompanyIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "yearsOfExperienceIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "recentlyChangedJobs": {
+      "type": "boolean"
+    },
+    "onlyWithEmail": {
+      "type": "boolean"
+    },
+    "onlyVerified": {
+      "type": "boolean"
+    },
+    "excludeLocations": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludeCompanies": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludeCurrentJobTitles": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludePastJobTitles": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludePastCompanies": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludeSchools": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludeIndustryIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludeSeniorityLevelIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "excludeFunctionIds": {
+      "type": "array",
+      "editor": "stringList"
+    },
+    "compact": {
+      "type": "boolean"
+    },
+    "excludeEmptyFields": {
+      "type": "boolean"
+    },
+    "verifyProfiles": {
+      "type": "boolean"
+    },
+    "enrichEmails": {
+      "type": "boolean"
+    },
+    "fullProfiles": {
+      "type": "boolean"
+    },
+    "deepVerify": {
+      "type": "boolean"
+    },
+    "googlePages": {
+      "type": "integer"
+    },
+    "maxConcurrency": {
+      "type": "integer"
+    },
+    "autoQuerySegmentation": {
+      "type": "boolean"
+    },
+    "postFilteringMongoDbQuery": {
+      "type": "object",
+      "editor": "json"
+    },
+    "dedupeStoreName": {
+      "type": "string",
+      "editor": "textfield"
+    },
+    "failOnIncomplete": {
+      "type": "boolean"
+    },
+    "startUrls": {
+      "type": "array",
+      "editor": "requestListSources"
+    },
+    "cookies": {
+      "type": "array",
+      "editor": "json"
+    },
+    "sdoKey": {
+      "type": "string",
+      "editor": "textfield"
+    },
+    "proxy": {
+      "type": "object",
+      "editor": "proxy"
+    }
+  }
+}

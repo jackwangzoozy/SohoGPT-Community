@@ -1,0 +1,482 @@
+[
+  {
+    "id": "R01",
+    "text": "Automatic reply: I am away from the office until 18 August with limited access to email. For urgent purchasing matters, contact Noor Alvi at noor.alvi@desertcrest.example.",
+    "expectedIntent": "auto_reply",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R02",
+    "text": "Hello, please quote 500 sets of king-size white cotton bedding, 300 TC, delivered to Jeddah. Also advise your MOQ and production lead time.\n\nRegards,\nFaris Nadeem\nRed Dune Hospitality\nfaris@reddune.example",
+    "expectedIntent": "inquiry",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R03",
+    "text": "We are perfectly happy with our current Turkish supplier, so please stop pitching this to us. There is no opportunity here.",
+    "expectedIntent": "reject",
+    "difficulty": "hard",
+    "note": "The prospect firmly rejects the offer and says to stop pitching, but does not explicitly request list removal, opt out, or data erasure.",
+    "fictional": true
+  },
+  {
+    "id": "R04",
+    "text": "Are you the same company that charged my card for a hotel booking in Dubai? I need a refund immediately.",
+    "expectedIntent": "other",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R05",
+    "text": "This could fit our new home-linen range. Send over your digital catalogue and company introduction, and I will review them with our product team.\n\nBest,\nEmily Hart\nNorthbay Living\nemily@northbayliving.example",
+    "expectedIntent": "interested",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R06",
+    "text": "Delivery Status Notification (Failure)\n\nYour message could not be delivered to purchasing@alnoortrading.example because the address does not exist. Please check the recipient address and try again.",
+    "expectedIntent": "bounce",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R07",
+    "text": "Thanks, but our purchasing plan for this year is already closed. You may contact me again in January when we prepare the next hotel supply budget.",
+    "expectedIntent": "not_now",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R08",
+    "text": "Please unsubscribe this address from all future marketing emails.",
+    "expectedIntent": "unsubscribe",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R09",
+    "text": "Can you send pricing for your 500 GSM hotel towels and bath mats? We would initially require around 2,000 pieces per color.",
+    "expectedIntent": "inquiry",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R10",
+    "text": "I am currently out of office at a trade fair and will return Monday. Your hotel bathrobe range sounds relevant, so I will take a closer look when I am back. This mailbox is not being monitored in the meantime.\n\nAuto-response from Lena Vogt, RhineHaus GmbH\nlena@rhinehaus.example",
+    "expectedIntent": "auto_reply",
+    "difficulty": "hard",
+    "note": "Although the message contains genuine-sounding interest, it explicitly identifies itself as an unmonitored automatic out-of-office response.",
+    "fictional": true
+  },
+  {
+    "id": "R11",
+    "text": "Interesting timing—we are reviewing suppliers for a hospitality launch. Could we arrange a short call next Wednesday to understand your capabilities and private-label process?",
+    "expectedIntent": "interested",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R12",
+    "text": "Not my department. I have forwarded your message to our hotel-products buyer, Yasmin. She will decide whether to respond.\n\nOmar Saleh\nomar@marinagate.example",
+    "expectedIntent": "other",
+    "difficulty": "hard",
+    "note": "The sender neither expresses buying interest nor requests commercial information; they only redirect the message to the appropriate person.",
+    "fictional": true
+  },
+  {
+    "id": "R13",
+    "text": "Opt me out. I did not consent to receive these sales messages.",
+    "expectedIntent": "unsubscribe",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R14",
+    "text": "Automated mail system response: The recipient is temporarily unavailable because the mailbox for sales@grandharbor.example has exceeded its storage quota. Delivery has failed; no further attempts will be made.",
+    "expectedIntent": "bounce",
+    "difficulty": "hard",
+    "note": "Despite being automated, this is a delivery-failure notification, so bounce is more specific than auto_reply.",
+    "fictional": true
+  },
+  {
+    "id": "R15",
+    "text": "We do like the collection, but cannot add another vendor before our current contract ends in six months. Send the general catalogue if convenient and check back with me in Q4.",
+    "expectedIntent": "not_now",
+    "difficulty": "hard",
+    "note": "There is mild interest and a catalogue request, but the decisive instruction is to revisit after a defined future point; no pricing is requested.",
+    "fictional": true
+  },
+  {
+    "id": "R16",
+    "text": "Thank you for reaching out. We do not have any interest in sourcing hotel textiles from your company.",
+    "expectedIntent": "reject",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R17",
+    "text": "Hi, your waterproof mattress protectors may be useful for our Amazon range. Please send the available specifications, packaging options, and a few product photos.\n\nChris Bell\nEverNest Commerce\nchris@evernest.example",
+    "expectedIntent": "interested",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R18",
+    "text": "We are not ready to place an order this quarter, but send your wholesale price list and sample charges now so we can include you in our comparison.",
+    "expectedIntent": "inquiry",
+    "difficulty": "hard",
+    "note": "The timing is deferred, but the explicit requests for wholesale prices and sample charges require quoting and outweigh the not-now language.",
+    "fictional": true
+  },
+  {
+    "id": "R19",
+    "text": "Thank you for your email. I am on annual leave through 6 September. Your message will not be forwarded. For immediate assistance, write to office@westmere.example.",
+    "expectedIntent": "auto_reply",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R20",
+    "text": "Who exactly are you, and where did you obtain this email address?",
+    "expectedIntent": "other",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R21",
+    "text": "Mail delivery failed: returning message to sender.\n\n550 5.1.1 <buyer@oakandloom.example>: Recipient address rejected: User unknown.",
+    "expectedIntent": "bounce",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R22",
+    "text": "Can you just remove me? Cheers.",
+    "expectedIntent": "unsubscribe",
+    "difficulty": "hard",
+    "note": "The casual wording is still an explicit request to be removed from the mailing list.",
+    "fictional": true
+  },
+  {
+    "id": "R23",
+    "text": "No, thanks. We manufacture all bedding in-house and are not looking for external supply.",
+    "expectedIntent": "reject",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R24",
+    "text": "Maybe later. Our UAE warehouse is overstocked with towels, and management has frozen new orders until at least February.",
+    "expectedIntent": "not_now",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R25",
+    "text": "Please provide a quotation for 1,000 microfiber pillows, vacuum packed, including CIF price to Hamburg and estimated delivery time.\n\nMit freundlichen Grüßen,\nJonas Keller\nSchlafMarkt\njonas@schlafmarkt.example",
+    "expectedIntent": "inquiry",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R26",
+    "text": "Remove our company and all associated addresses from your mailing database. Do not send further promotional communication.",
+    "expectedIntent": "unsubscribe",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R27",
+    "text": "Do your factories hold OEKO-TEX Standard 100 and BSCI certification? We only consider compliant producers for our German retail program.",
+    "expectedIntent": "interested",
+    "difficulty": "hard",
+    "note": "The prospect is screening supplier eligibility and asks to learn about certifications, but makes no request for prices, MOQ, or paid samples.",
+    "fictional": true
+  },
+  {
+    "id": "R28",
+    "text": "This is an automated acknowledgement. We have received your email and created ticket #HD-18472. A member of the procurement support team will reply within three business days.",
+    "expectedIntent": "auto_reply",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R29",
+    "text": "Dear Sir, I am looking for work in textile export. Please see my CV attached and tell me if you have vacancy for sales manager.\n\nRegards,\nMahmoud Kareem\nmahmoud@careerbox.example",
+    "expectedIntent": "other",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R30",
+    "text": "Vacation responder for accounts@sunspire.example: This inbox cannot accept your message because it is over quota. Your email was not delivered. The account owner will return from holiday on 12 July.",
+    "expectedIntent": "bounce",
+    "difficulty": "hard",
+    "note": "The vacation wording resembles an out-of-office reply, but the message explicitly states that delivery failed due to quota, making bounce the best label.",
+    "fictional": true
+  },
+  {
+    "id": "R31",
+    "text": "Unsubscribe. Please do not share or retain my contact details for marketing.",
+    "expectedIntent": "unsubscribe",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R32",
+    "text": "Another cold email promising premium quality—how original. We already have three approved suppliers and certainly do not need a fourth.",
+    "expectedIntent": "reject",
+    "difficulty": "hard",
+    "note": "The sarcastic tone could look conversational, but the substantive message clearly declines the supplier offer.",
+    "fictional": true
+  },
+  {
+    "id": "R33",
+    "text": "Your products may suit us, just not at present. We are moving offices and have paused all new supplier evaluations until the relocation is complete in November.",
+    "expectedIntent": "not_now",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R34",
+    "text": "Kindly send your MOQ and FOB Shanghai prices for embroidered bathrobes in white and navy. We need sizes M through XXL and custom logo packing.",
+    "expectedIntent": "inquiry",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R35",
+    "text": "Hello from Manchester. We supply several independent hotels and are exploring a replacement for our current pillow range. I would like to see your fill materials, firmness options, test reports, and catalogue. If the products match our requirements, we can schedule a video meeting with our commercial director.\n\nSophie Grant\nPennine Contract Supplies\nsophie@penninecontract.example",
+    "expectedIntent": "interested",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R36",
+    "text": "Under UK GDPR, withdraw my details from your direct-marketing list and confirm that I will receive no more outreach.",
+    "expectedIntent": "unsubscribe",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R37",
+    "text": "Automated response: Ahmed Rahman is attending supplier meetings and will have no email access until Thursday. Please contact procurement.assistant@pearlcrescent.example for urgent issues.",
+    "expectedIntent": "auto_reply",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R38",
+    "text": "Before discussing towels, answer one thing: how did you identify me as a buyer? I left that company two years ago.",
+    "expectedIntent": "other",
+    "difficulty": "hard",
+    "note": "The sender is questioning the contact source and states they no longer work at the target company; they do not express product interest or explicitly opt out.",
+    "fictional": true
+  },
+  {
+    "id": "R39",
+    "text": "Undeliverable: Hotel Linen Proposal\n\nRemote server returned: 554 5.4.0 Message rejected. The destination domain oasisrooms.example could not be found.",
+    "expectedIntent": "bounce",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R40",
+    "text": "Erase my personal data under GDPR, including this email address and any profiling attached to it. I object to further direct marketing.",
+    "expectedIntent": "unsubscribe",
+    "difficulty": "hard",
+    "note": "This is an explicit legal data-erasure and marketing opt-out request.",
+    "fictional": true
+  },
+  {
+    "id": "R41",
+    "text": "Please don't contact me again about this. We have a long-term linen supplier and are not interested in changing.",
+    "expectedIntent": "reject",
+    "difficulty": "hard",
+    "note": "The primary content is a firm commercial rejection based on an existing supplier. The wording asks not to be contacted about this offer, rather than explicitly requesting mailing-list removal or data erasure.",
+    "fictional": true
+  },
+  {
+    "id": "R42",
+    "text": "We have no budget remaining for new samples or supplier trials this season. Please reach out after our new fiscal year begins in April.\n\nAva Morris\nSeabrook Hotels\nava@seabrook.example",
+    "expectedIntent": "not_now",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R43",
+    "text": "What is the sample cost for one bath towel, one hand towel, and one bathrobe shipped by air to California? If sample quality is acceptable, our projected order is 5,000 units.",
+    "expectedIntent": "inquiry",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R44",
+    "text": "We are open to learning more. Please share your main product catalogue, factory overview, typical lead times, and private-label options. No need for a quotation yet; we first want to assess whether the range suits our brand.\n\nDaniel Price\nCedar & Finch\nbuyers@cedarfinch.example",
+    "expectedIntent": "interested",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R45",
+    "text": "Not this month—we just received two containers of linen. Keep my details and try again around the end of summer.",
+    "expectedIntent": "not_now",
+    "difficulty": "hard",
+    "note": "The prospect is postponing due to current inventory and explicitly gives a future contact window, rather than rejecting permanently.",
+    "fictional": true
+  },
+  {
+    "id": "R46",
+    "text": "Thank you for contacting Falcon Crown Imports. This automated message confirms receipt of your email. Office hours are Sunday to Thursday, 09:00–17:00 GST.",
+    "expectedIntent": "auto_reply",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R47",
+    "text": "You need my sister company, not us. Try textilebuying@silverminaret.example; they handle hotel supplies. I cannot comment on their interest.",
+    "expectedIntent": "other",
+    "difficulty": "hard",
+    "note": "This is a wrong-recipient redirection without an indication that the sender or referred company is interested.",
+    "fictional": true
+  },
+  {
+    "id": "R48",
+    "text": "The following message to <m.wagner@hansekontor.example> was undeliverable.\nReason: 550 Mailbox disabled.",
+    "expectedIntent": "bounce",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R49",
+    "text": "Appreciate the email. Your range looks professional, but changing suppliers would create more work than value for us. We will pass.",
+    "expectedIntent": "reject",
+    "difficulty": "hard",
+    "note": "The compliment creates a positive surface tone, but 'we will pass' is an unambiguous rejection with no future timing.",
+    "fictional": true
+  },
+  {
+    "id": "R50",
+    "text": "Our sourcing manager is occupied with the Ramadan opening schedule. Could you reconnect after Eid? We won't evaluate any new textile partners before then.",
+    "expectedIntent": "not_now",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R51",
+    "text": "Could you quote both 300 TC cotton and 180 TC polycotton duvet cover sets for 250 hotel rooms? Please show EXW and CIF Dubai prices separately and state payment terms.",
+    "expectedIntent": "inquiry",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R52",
+    "text": "I showed your email to our founder and she wants to understand your custom-design process. Are you available for a 20-minute call on Tuesday afternoon?\n\nMaya Brooks\nLarkspur Home\nmaya@larkspurhome.example",
+    "expectedIntent": "interested",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R53",
+    "text": "I am away on parental leave until 3 March and will not read messages during this period. Incoming emails are not forwarded. Please contact helen.cho@meridiansoftgoods.example.",
+    "expectedIntent": "auto_reply",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R54",
+    "text": "Can you help locate a parcel I ordered from another website? Tracking says it came from Shenzhen, so perhaps it belongs to you. Number: ZX-884102.",
+    "expectedIntent": "other",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R55",
+    "text": "Warning: message delayed for 72 hours and now expired.\n\nDelivery to procurement@royaldate.example failed after repeated attempts. Connection refused by destination server.",
+    "expectedIntent": "bounce",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R56",
+    "text": "Your email reached me through our general inbox. We may have a use for quick-dry towels in our serviced apartments. Send technical sheets and color options, and I will discuss them at Friday's operations meeting.",
+    "expectedIntent": "interested",
+    "difficulty": "hard",
+    "note": "Mentioning that the message was routed from a general inbox could suggest forwarding, but the sender personally expresses potential interest and requests product information.",
+    "fictional": true
+  },
+  {
+    "id": "R57",
+    "text": "We tested similar Chinese bedding last year and decided against this sourcing route. Thanks, but we won't reconsider.",
+    "expectedIntent": "reject",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R58",
+    "text": "Hello dear, we can promote your website to page one of Google and bring 10,000 visitors monthly. Reply YES for our SEO package.",
+    "expectedIntent": "other",
+    "difficulty": "easy",
+    "note": "",
+    "fictional": true
+  },
+  {
+    "id": "R59",
+    "text": "AUTO-REPLY — Your request for pricing has been received by Crownstay Procurement Portal. Reference CP-77109. This acknowledgement was generated automatically; replies to this address are not monitored. A sourcing representative may contact you after review.",
+    "expectedIntent": "auto_reply",
+    "difficulty": "hard",
+    "note": "The text mentions pricing, but it is an automated ticket acknowledgement rather than a prospect personally requesting a quote.",
+    "fictional": true
+  },
+  {
+    "id": "R60",
+    "text": "Perhaps you can surprise me: send the MOQ and your best unit price for 1,200 queen mattress protectors, including delivery to New York. We normally buy locally, so the landed cost must be competitive.",
+    "expectedIntent": "inquiry",
+    "difficulty": "hard",
+    "note": "The skeptical phrasing and preference for local buying do not negate the explicit requests for MOQ and unit pricing.",
+    "fictional": true
+  }
+]

@@ -1,0 +1,468 @@
+@import "tailwindcss";
+
+/*
+ * SohoGPT 视觉令牌：暖纸色画布、海军蓝正文与主操作、铜金强调色。
+ * 页面仍沿用 2.0 的结构和组件；历史 teal-* 类名在这里统一映射为 SohoGPT 的铜金色阶。
+ */
+
+/* 深色变体只由 html.dark 触发（用户可选 浅色 / 深色 / 跟随系统） */
+@custom-variant dark (&:where(.dark, .dark *));
+:root {
+  color-scheme: light;
+  --background: #f7f4ec;
+  --foreground: #192b35;
+  --surface: #ffffff;
+  --surface-alt: #f6f5ef;
+  --border: #e4e4dd;
+  --border-soft: #edf0eb;
+  --brand: #aa7438;
+  --brand-strong: #8f602e;
+  --brand-soft: #f0e3d0;
+  --on-brand: #ffffff;
+  --accent: #aa7438;
+  --ring: rgb(170 116 56 / 0.42);
+  --sidebar: #f6f5ef;
+  --navy: #102331;
+  --navy-soft: #1b3747;
+  --muted: #667780;
+
+  /*
+   * 首页对话工作台的画布，取自 sohogpt V1.98「暖白 / 薄荷色画布」：
+   * 侧栏 #f9f8f4 比画布略亮，画布 #f4f3ee，卡片再亮一档 #fdfdfc。
+   * 三层由深到浅，视觉上侧栏「浮」在画布旁、卡片「贴」在画布上。
+   */
+  --home-canvas: #f4f3ee;
+  --home-surface: #fdfdfc;
+  --home-line: #e5e2da;
+
+  --color-teal-50: #fbf6ee;
+  --color-teal-100: #f5eadb;
+  --color-teal-200: #ead4b8;
+  --color-teal-300: #dcb78c;
+  --color-teal-400: #c99158;
+  --color-teal-500: #b78042;
+  --color-teal-600: #aa7438;
+  --color-teal-700: #8f602e;
+  --color-teal-800: #704a27;
+  --color-teal-900: #563b24;
+
+  --color-neutral-50: #f6f5ef;
+  --color-neutral-100: #f0f0ec;
+  --color-neutral-200: #e4e4dd;
+  --color-neutral-300: #cfd4cf;
+  --color-neutral-400: #9aa6ad;
+  --color-neutral-500: #667780;
+  --color-neutral-600: #53626b;
+  --color-neutral-700: #3a4d58;
+  --color-neutral-800: #263d49;
+  --color-neutral-900: #192b35;
+  --color-neutral-950: #102331;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-on-brand: var(--on-brand);
+  --color-sidebar: var(--sidebar);
+  --color-home-canvas: var(--home-canvas);
+  --color-home-surface: var(--home-surface);
+  --color-home-line: var(--home-line);
+  --font-sans: var(--font-geist-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --radius-card: 0.75rem;
+  --animate-caret: caret 1s steps(1) infinite;
+  --animate-fade-in: fade-in 150ms ease-out;
+  --animate-slide-in: slide-in 200ms ease-out;
+  --animate-page-in: page-in 180ms ease-out;
+  --animate-pop-in: pop-in 140ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-lead-in: lead-in 3000ms ease-out;
+  --animate-tick: tick 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-scan: scan 1.8s ease-in-out infinite;
+  --animate-ping-soft: ping-soft 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+
+  @keyframes caret {
+    50% { opacity: 0; }
+  }
+  /* 托管详情：新线索从上面滑入，并带一段渐隐的高亮底色 */
+  @keyframes lead-in {
+    0% { opacity: 0; transform: translateY(-8px); background-color: rgb(47 79 216 / 0.07); box-shadow: inset 0 0 0 1px rgb(47 79 216 / 0.25); }
+    12% { opacity: 1; transform: none; }
+    100% { background-color: transparent; box-shadow: inset 0 0 0 1px transparent; }
+  }
+  /* 数字变化时跳一下 */
+  @keyframes tick {
+    0% { transform: translateY(4px); opacity: 0.3; }
+    100% { transform: none; opacity: 1; }
+  }
+  /* 找客户中的扫描条 */
+  @keyframes scan {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(250%); }
+  }
+  @keyframes ping-soft {
+    75%, 100% { transform: scale(2.2); opacity: 0; }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: none; }
+  }
+  /* 页面切换只做透明度：不用 transform，避免页面里 fixed 定位的抽屉/弹窗在动画期间错位 */
+  @keyframes page-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes pop-in {
+    from { opacity: 0; transform: scale(0.97) translateY(-4px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes slide-in {
+    from { transform: translateX(100%); }
+    to { transform: none; }
+  }
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    /* @theme inline 不会输出 --font-sans 变量，这里写完整字体栈 */
+    font-family: var(--font-geist-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    /* 数字等宽：统计数字跳动时宽度不变 */
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::selection {
+    background: rgb(170 116 56 / 0.24);
+    color: var(--foreground);
+  }
+
+  input,
+  textarea,
+  select {
+    caret-color: var(--brand);
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  /* 统一的键盘焦点环（鼠标点击不显示）；放在 base 层，组件上的 outline-none 可以覆盖 */
+  :where(button, a, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  /* 细滚动条 */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #c7cec9 transparent;
+  }
+}
+
+/*
+ * 首页对话工作台画布：底色 + 右上角一片极淡的薄荷光晕。
+ * sohogpt 用的是 CSS 渐变，不是图片；深色下光晕会发脏，所以只留纯色。
+ */
+.home-canvas {
+  background-color: var(--home-canvas);
+  background-image: radial-gradient(
+    ellipse 72% 56% at 100% 0%,
+    rgb(219 237 225 / 0.34) 0%,
+    rgb(219 237 225 / 0) 100%
+  );
+}
+html.dark .home-canvas {
+  background-image: none;
+}
+
+/*
+ * 首页对话工作台的几何：逐条复刻 sohogpt dist/styles.css 里 V1.98「左对齐」那段
+ * —— `.main-home .b-chat-scroll` / `.main-home .b-compose`（17277-17290 行）。
+ *
+ * 关键：滚动内距和输入框左右外边距用的是**同一个** P = clamp(28px,5vw,88px)，
+ * 所以板块左边缘和输入框左边缘严格落在同一条线上；输入框不设宽度上限，右侧可以超出板块。
+ *
+ * 两个坑：
+ * ① 这段必须写在 CSS 里而不是堆 Tailwind 任意变体——多个 @media 任意变体在产出顺序上
+ *    谁压谁不稳定，实测 721px 那条会盖掉 1051px 那条，内距会从 88 掉到 64。
+ * ② 参考里 `@media(max-width:1050px)` 还有一条 `.main-home .b-chat-scroll{74px …}`
+ *    和更靠后的 17277 行同权重，被后者整条盖掉，等于死代码（实测 900px 宽下仍是 28px）。
+ *    所以这里不写窄屏特例，否则反而和参考不一致。
+ */
+.home-scroll {
+  padding: 28px clamp(28px, 5vw, 88px) 28px;
+}
+.home-compose {
+  margin: 0 clamp(28px, 5vw, 88px) 12px;
+}
+@media (min-width: 721px) {
+  .home-compose {
+    margin-bottom: 18px;
+  }
+}
+
+/* ---------- 对话头像：AI 青绿方块 / 我 沙色方块（30×30，圆角 9） ----------
+ * 形状取自设计稿的两个小方块；用 CSS 画而不是贴图，任何 DPI 下都清晰。
+ * 两条消息规则一致：头像永远在内容之前 —— AI 头像在正文左边，我的头像在气泡左边、
+ * 气泡本身贴住内容区右边缘（= 下方输入框右边缘）。
+ */
+.chat-avatar {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  user-select: none;
+}
+.chat-avatar-ai {
+  background: #148b78;
+  color: #fff;
+}
+.chat-avatar-me {
+  background: #e7dbc8;
+  color: #192b35;
+}
+.dark .chat-avatar-me {
+  background: #3b3428;
+  color: #e8dcc6;
+}
+
+/* ---------- 输入区芯片：逐条对齐 sohogpt 的 .compose-chip ---------- */
+.compose-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--home-line);
+  background: var(--home-surface);
+  border-radius: 8px;
+  padding: 5px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #5b6d74;
+  white-space: nowrap;
+  transition:
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+.compose-chip > svg {
+  width: 13px;
+  height: 13px;
+  flex: none;
+}
+.compose-chip:hover {
+  border-color: #d9c6a9;
+  color: var(--brand);
+}
+/* 选中态：浅薄荷底 + 绿边，和 sohogpt 的 .compose-chip.active 一致 */
+.compose-chip[aria-pressed="true"] {
+  background: rgb(86 163 122 / 0.12);
+  border-color: #7fbf9d;
+  color: #2f7a55;
+}
+.compose-drop-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding-left: 2px;
+  font-size: 11px;
+  color: #9aa7ab;
+  white-space: nowrap;
+}
+.compose-drop-hint > svg {
+  width: 13px;
+  height: 13px;
+  flex: none;
+}
+.kbd-hint {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  white-space: nowrap;
+  color: #9aa7ab;
+}
+/* 窄屏放不下这些提示，sohogpt 也是直接隐藏 */
+@media (max-width: 767px) {
+  .compose-drop-hint,
+  .kbd-hint {
+    display: none;
+  }
+}
+html.dark .compose-chip {
+  color: var(--color-neutral-400);
+}
+html.dark .compose-chip:hover {
+  border-color: #4a3a26;
+  color: var(--brand);
+}
+html.dark .compose-chip[aria-pressed="true"] {
+  background: rgb(61 122 99 / 0.22);
+  border-color: #3d7a63;
+  color: #9ae6c0;
+}
+html.dark .compose-drop-hint,
+html.dark .kbd-hint {
+  color: var(--color-neutral-400);
+}
+
+/* 系统设置了“减少动态效果”：所有动画/过渡几乎瞬时完成 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 深色主题保留原有功能，并沿用同一套海军蓝 + 铜金品牌语言。 */
+html.dark {
+  color-scheme: dark;
+  --background: #0c1b24;
+  --foreground: #edf0eb;
+  --surface: #142a36;
+  --surface-alt: #19323e;
+  --border: #2a4450;
+  --border-soft: #223b47;
+  --brand: #d3a66f;
+  --brand-strong: #e3c19a;
+  --brand-soft: #3b3024;
+  --accent: #d3a66f;
+  --ring: rgb(211 166 111 / 0.5);
+  --sidebar: #0c1b24;
+
+  /* 深色下把三层压成同一族深色，只靠边框区分层次 */
+  --home-canvas: #0c1b24;
+  --home-surface: #142a36;
+  --home-line: #2a4450;
+
+  --color-neutral-50: #19323e;
+  --color-neutral-100: #203a46;
+  --color-neutral-200: #2a4450;
+  --color-neutral-300: #3d5964;
+  --color-neutral-400: #78909a;
+  --color-neutral-500: #9fb0b5;
+  --color-neutral-600: #b8c7cc;
+  --color-neutral-700: #ced8db;
+  --color-neutral-800: #e1e7e7;
+  --color-neutral-900: #f2f4ef;
+
+  --color-teal-50: #3b3024;
+  --color-teal-100: #4a3825;
+  --color-teal-200: #654a2b;
+  --color-teal-700: #e3c19a;
+  --color-teal-800: #efd4b4;
+  --color-teal-900: #f6e4cf;
+  --color-green-50: #182f26;
+  --color-green-100: #193b2b;
+  --color-green-200: #1b5735;
+  --color-green-700: #86efac;
+  --color-green-800: #bbf7d0;
+  --color-green-900: #dcfce7;
+  --color-red-50: #331f23;
+  --color-red-100: #422226;
+  --color-red-200: #65282c;
+  --color-red-700: #fca5a5;
+  --color-red-800: #fecaca;
+  --color-red-900: #fee2e2;
+  --color-amber-50: #342a1c;
+  --color-amber-100: #43341a;
+  --color-amber-200: #674917;
+  --color-amber-700: #fcd34d;
+  --color-amber-800: #fde68a;
+  --color-amber-900: #fef3c7;
+  --color-sky-50: #162b38;
+  --color-sky-100: #153547;
+  --color-sky-200: #144b67;
+  --color-sky-700: #7dd3fc;
+  --color-sky-800: #bae6fd;
+  --color-sky-900: #e0f2fe;
+  --color-violet-50: #26223a;
+  --color-violet-100: #2e2649;
+  --color-violet-200: #41316c;
+  --color-violet-700: #c4b5fd;
+  --color-violet-800: #ddd6fe;
+  --color-violet-900: #ede9fe;
+  --color-orange-50: #34251d;
+  --color-orange-100: #442b1c;
+  --color-orange-200: #68391b;
+  --color-orange-700: #fdba74;
+  --color-orange-800: #fed7aa;
+  --color-orange-900: #ffedd5;
+  --color-emerald-50: #162e2b;
+  --color-emerald-100: #163932;
+  --color-emerald-200: #145342;
+  --color-emerald-700: #6ee7b7;
+  --color-emerald-800: #a7f3d0;
+  --color-emerald-900: #d1fae5;
+}
+
+html.dark * {
+  scrollbar-color: #3d5964 transparent;
+}
+html.dark ::selection {
+  background: rgb(211 166 111 / 0.32);
+}
+/* 深色下卡片阴影几乎看不见，用 1px 描边代替层次；阴影压淡避免发脏 */
+html.dark .shadow-sm,
+html.dark .shadow-md,
+html.dark .shadow-lg,
+html.dark .shadow-xl {
+  --tw-shadow-color: rgb(0 0 0 / 0.5);
+}
+
+/*
+ * 骨架屏：一道柔光从左边缓慢扫到右边，代替原先 `animate-pulse` 的整块呼吸。
+ * 整块明暗呼吸在多个骨架并排时会一起「眨眼」，就是用户说的「一闪一闪」；
+ * 扫光只有局部亮度变化，视觉上更接近「正在填充」，也不会让眼睛一直捕捉明暗跳动。
+ */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--border-soft);
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 0.62) 50%, transparent 100%);
+  transform: translateX(-100%);
+  animation: skeleton-sweep 1.5s ease-in-out infinite;
+}
+
+html.dark .skeleton::after {
+  background-image: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 0.08) 50%, transparent 100%);
+}
+
+@keyframes skeleton-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  55%,
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* 关掉动效偏好下保持静态色块，不要一屏都在动 */
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after {
+    animation: none;
+    opacity: 0;
+  }
+}

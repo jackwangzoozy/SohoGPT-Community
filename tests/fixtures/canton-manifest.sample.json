@@ -1,0 +1,75 @@
+{
+  "task4": {
+    "totalPassed": 2,
+    "emailPairs": 3,
+    "batches": [
+      {
+        "file": "sheet1.json",
+        "passed": 2,
+        "rows": [
+          {
+            "platformId": "P1",
+            "name": "Acme Pet Supply",
+            "sourceRowNo": "8",
+            "actualWorksheetRow": "5",
+            "relevance": "中",
+            "emails": [
+              "a@acme.test",
+              "b@acme.test"
+            ],
+            "cutpoint": "零售连锁，卖宠物用品",
+            "country": "United States",
+            "website": "https://acme.test",
+            "contactName": "Ann",
+            "sourceFile": "sheet1.json"
+          },
+          {
+            "platformId": "P2",
+            "name": "Beta Trading",
+            "sourceRowNo": "9",
+            "actualWorksheetRow": "6",
+            "relevance": "高",
+            "emails": [
+              "x@beta.test"
+            ],
+            "cutpoint": "批发商，供应酒店",
+            "country": "United States",
+            "website": "",
+            "contactName": "",
+            "sourceFile": "sheet1.json"
+          },
+          {
+            "platformId": "P3",
+            "name": "Low Relevance Co",
+            "sourceRowNo": "10",
+            "actualWorksheetRow": "7",
+            "relevance": "低",
+            "emails": [
+              "z@low.test"
+            ],
+            "cutpoint": "",
+            "country": "United States",
+            "website": "",
+            "contactName": "",
+            "sourceFile": "sheet1.json"
+          },
+          {
+            "platformId": "P4",
+            "name": "No Mail Co",
+            "sourceRowNo": "11",
+            "actualWorksheetRow": "8",
+            "relevance": "中",
+            "emails": [
+              "not-an-email"
+            ],
+            "cutpoint": "有角度但没邮箱",
+            "country": "United States",
+            "website": "",
+            "contactName": "",
+            "sourceFile": "sheet1.json"
+          }
+        ]
+      }
+    ]
+  }
+}

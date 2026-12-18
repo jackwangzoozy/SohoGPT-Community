@@ -1,0 +1,11 @@
+-- 0034：托管任务的「城市计划」落库
+--
+-- 背景：以前每个国家翻哪些城市是写死的静态表（lib/markets 的 MARKET_CITIES），
+-- 那张表是酒店布草时代按「旅游城市」挑的，跟客户档案里的产品没关系。
+-- 现在改成：任务启动后按「客户产品 × 国家」让模型列一遍这个品类相关的城市
+-- （清关口岸 / 区域分销枢纽 / 该品类批发集散地），**不设上限**，存这里；
+-- 生成之后允许用户在界面上改，改完轮次（词对 × 城市数）跟着变。
+--
+-- 存成 {} 表示还没生成过。读的时候统一走 lib/autopilot/city-plan.ts 的 parseCityPlan()，
+-- 空值/坏值都退化成静态表，不会让任务停摆。
+ALTER TABLE "campaigns" ADD COLUMN IF NOT EXISTS "city_plan" text DEFAULT '{}' NOT NULL;

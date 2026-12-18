@@ -1,0 +1,74 @@
+{
+  "name": "sohogpt-community",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "prod": "next build --turbopack && next start",
+    "lint": "eslint",
+    "test": "node scripts/test.mjs",
+    "test:parsers": "tsx --test tests/assemble-tool-calls.test.ts tests/parse-document.test.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:import-sqlite": "tsx scripts/import-sqlite.ts",
+    "worker": "tsx scripts/worker.ts",
+    "admin:create": "tsx scripts/create-admin.ts",
+    "search:probe": "tsx scripts/search-probe.ts",
+    "test:pg": "node scripts/test-pg.mjs",
+    "db:check": "tsx scripts/db-check.ts",
+    "vision:probe": "tsx scripts/vision-probe.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.5.10",
+    "bcryptjs": "^3.0.3",
+    "drizzle-orm": "^0.45.4",
+    "geist": "1.8.1",
+    "imapflow": "^2.5.2",
+    "jose": "^6.2.12",
+    "jszip": "^3.10.2",
+    "lucide-react": "1.59.0",
+    "mailparser": "^3.15.5",
+    "mammoth": "^1.13.0",
+    "next": "^15.5.31",
+    "nodemailer": "^10.6.7",
+    "pdf-parse": "^2.4.5",
+    "postgres": "3.4.9",
+    "qrcode": "1.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-markdown": "10.1.0",
+    "remark-cjk-friendly": "2.3.2",
+    "remark-gfm": "4.0.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^20",
+    "@types/nodemailer": "^8.0.2",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "better-sqlite3": "^13.0.3",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.28",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.30"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    }
+  },
+  "license": "MIT"
+}

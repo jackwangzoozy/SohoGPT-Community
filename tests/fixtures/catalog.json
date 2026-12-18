@@ -1,0 +1,1321 @@
+{
+  "productCatalog": [
+    {
+      "sku": "SAMPLE-MS021",
+      "name": "Slow feeder bowls MS021",
+      "productLine": "Slow feeder bowls",
+      "aliases": [
+        "\u6162\u98df\u7897"
+      ],
+      "material": "silicone",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 1,
+      "sourceQuote": "22 cm",
+      "wholesaleMoq": 48,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-MS023",
+      "name": "Slow feeder bowls MS023",
+      "productLine": "Slow feeder bowls",
+      "aliases": [
+        "\u6162\u98df\u7897"
+      ],
+      "material": "silicone",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 2,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": 40,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-YS005",
+      "name": "Water fountains YS005",
+      "productLine": "Water fountains",
+      "aliases": [
+        "\u5ba0\u7269\u996e\u6c34\u673a"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 3,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": 12,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-YS001",
+      "name": "Water fountains YS001",
+      "productLine": "Water fountains",
+      "aliases": [
+        "\u5ba0\u7269\u996e\u6c34\u673a"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 4,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-WS006",
+      "name": "Smart feeder WS006",
+      "productLine": "Smart feeder",
+      "aliases": [
+        "\u81ea\u52a8\u5582\u98df\u5668"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 5,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-TS001",
+      "name": "Sample TS001",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 6,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "unresolved",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-ZD004",
+      "name": "Travel bowls ZD004",
+      "productLine": "Travel bowls",
+      "aliases": [
+        "\u6298\u53e0\u7897"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 7,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO007",
+      "name": "Sample DEMO007",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 8,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO008",
+      "name": "Sample DEMO008",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 9,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO009",
+      "name": "Sample DEMO009",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 10,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO010",
+      "name": "Sample DEMO010",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 11,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO011",
+      "name": "Sample DEMO011",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 12,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO012",
+      "name": "Sample DEMO012",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 13,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO013",
+      "name": "Sample DEMO013",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 14,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO014",
+      "name": "Sample DEMO014",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 15,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO015",
+      "name": "Sample DEMO015",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 16,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO016",
+      "name": "Sample DEMO016",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 17,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO017",
+      "name": "Sample DEMO017",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 18,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO018",
+      "name": "Sample DEMO018",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 19,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO019",
+      "name": "Sample DEMO019",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 20,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO020",
+      "name": "Sample DEMO020",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 21,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO021",
+      "name": "Sample DEMO021",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 22,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO022",
+      "name": "Sample DEMO022",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 23,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO023",
+      "name": "Sample DEMO023",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 24,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO024",
+      "name": "Sample DEMO024",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 25,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO025",
+      "name": "Sample DEMO025",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 26,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO026",
+      "name": "Sample DEMO026",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 27,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO027",
+      "name": "Sample DEMO027",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 28,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO028",
+      "name": "Sample DEMO028",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 29,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO029",
+      "name": "Sample DEMO029",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 30,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO030",
+      "name": "Sample DEMO030",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 31,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO031",
+      "name": "Sample DEMO031",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 32,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO032",
+      "name": "Sample DEMO032",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 33,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO033",
+      "name": "Sample DEMO033",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 34,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO034",
+      "name": "Sample DEMO034",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 35,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO035",
+      "name": "Sample DEMO035",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 36,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO036",
+      "name": "Sample DEMO036",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 37,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO037",
+      "name": "Sample DEMO037",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 38,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO038",
+      "name": "Sample DEMO038",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 39,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO039",
+      "name": "Sample DEMO039",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 40,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO040",
+      "name": "Sample DEMO040",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 41,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO041",
+      "name": "Sample DEMO041",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 42,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO042",
+      "name": "Sample DEMO042",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 43,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO043",
+      "name": "Sample DEMO043",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 44,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO044",
+      "name": "Sample DEMO044",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 45,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO045",
+      "name": "Sample DEMO045",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 46,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO046",
+      "name": "Sample DEMO046",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 47,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO047",
+      "name": "Sample DEMO047",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 48,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO048",
+      "name": "Sample DEMO048",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 49,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO049",
+      "name": "Sample DEMO049",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 50,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO050",
+      "name": "Sample DEMO050",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 51,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO051",
+      "name": "Sample DEMO051",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 52,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO052",
+      "name": "Sample DEMO052",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 53,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO053",
+      "name": "Sample DEMO053",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 54,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO054",
+      "name": "Sample DEMO054",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 55,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO055",
+      "name": "Sample DEMO055",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 56,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO056",
+      "name": "Sample DEMO056",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 57,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO057",
+      "name": "Sample DEMO057",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 58,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO058",
+      "name": "Sample DEMO058",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 59,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO059",
+      "name": "Sample DEMO059",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 60,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO060",
+      "name": "Sample DEMO060",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 61,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO061",
+      "name": "Sample DEMO061",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 62,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO062",
+      "name": "Sample DEMO062",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 63,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO063",
+      "name": "Sample DEMO063",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 64,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO064",
+      "name": "Sample DEMO064",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 65,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO065",
+      "name": "Sample DEMO065",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 66,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO066",
+      "name": "Sample DEMO066",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 67,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO067",
+      "name": "Sample DEMO067",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 68,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO068",
+      "name": "Sample DEMO068",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 69,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO069",
+      "name": "Sample DEMO069",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 70,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO070",
+      "name": "Sample DEMO070",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 71,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO071",
+      "name": "Sample DEMO071",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 72,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO072",
+      "name": "Sample DEMO072",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 73,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO073",
+      "name": "Sample DEMO073",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 74,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO074",
+      "name": "Sample DEMO074",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 75,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO075",
+      "name": "Sample DEMO075",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 76,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO076",
+      "name": "Sample DEMO076",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 77,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO077",
+      "name": "Sample DEMO077",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 78,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO078",
+      "name": "Sample DEMO078",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 79,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO079",
+      "name": "Sample DEMO079",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 80,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO080",
+      "name": "Sample DEMO080",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 81,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO081",
+      "name": "Sample DEMO081",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 82,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO082",
+      "name": "Sample DEMO082",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 83,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO083",
+      "name": "Sample DEMO083",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 84,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO084",
+      "name": "Sample DEMO084",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 85,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO085",
+      "name": "Sample DEMO085",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 86,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    },
+    {
+      "sku": "SAMPLE-DEMO086",
+      "name": "Sample DEMO086",
+      "productLine": "Sample",
+      "aliases": [
+        "\u6837\u54c1"
+      ],
+      "material": "",
+      "sourceDocument": "Synthetic fixture",
+      "sourcePage": 87,
+      "sourceQuote": "Example only",
+      "wholesaleMoq": null,
+      "linkStatus": "mapped_unverified",
+      "status": "verified"
+    }
+  ],
+  "ownerApproval": {
+    "skus": [
+      "SAMPLE-ZD004",
+      "SAMPLE-DEMO007",
+      "SAMPLE-DEMO008",
+      "SAMPLE-DEMO009",
+      "SAMPLE-DEMO010",
+      "SAMPLE-DEMO011",
+      "SAMPLE-DEMO012",
+      "SAMPLE-DEMO013"
+    ]
+  }
+}

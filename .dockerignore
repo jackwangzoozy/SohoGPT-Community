@@ -1,0 +1,13 @@
+# 构建上下文里绝不能带密钥和本地数据
+.env
+.env.*
+!.env.production.example
+data
+node_modules
+.next
+.git
+coverage
+*.log
+*.pem
+.DS_Store
+secrets

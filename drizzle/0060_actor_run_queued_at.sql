@@ -1,0 +1,11 @@
+-- 采集 run 的真实排队时间（专项核验 2026-11-30，第 3 条）
+--
+-- 问题：`executePlan()` 在并发满时会进等待循环（最多 ACTOR_QUEUE_WAIT_SECS=30 秒），
+-- 但 actor_runs 行是在**等完之后**才插入的（created_at 那一刻名额已经拿到了），
+-- 于是「这次排队等了多久」在库里没有任何痕迹 —— 只能拿平台响应耗时冒充，那是两回事。
+--
+-- 只加一列，语义定死：
+--   queued_at 非空 = 这一次确实排过队，值是「开始排队」的时刻，排队时长 = created_at - queued_at
+--   queued_at 为空 = 没排队（本迁移上线后的数据）或当时没记录（历史数据，明确算「未知」）
+-- 统计 p50/p95/最大值时只取 queued_at 非空的行，历史样本不猜、不用响应耗时顶替。
+ALTER TABLE "actor_runs" ADD COLUMN IF NOT EXISTS "queued_at" timestamp with time zone;

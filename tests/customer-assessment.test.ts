@@ -1,0 +1,82 @@
+import assert from "node:assert/strict";
+import { before, after, test } from "node:test";
+import { setupDb, teardownDb, call, createUser } from "./helpers";
+import { generationFixture } from "./autopilot-fixture";
+before(setupDb);
+after(teardownDb);
+import { applyLeadReport } from "../lib/apply-research";
+import { assessCustomer, boardAssessments } from "../lib/customer-assessment";
+import { tenant } from "../lib/tenancy";
+import { draftPersonalized } from "../lib/autopilot/pipeline";
+import { mockEmailFromMessages } from "../scripts/mock-email.mjs";
+import { GET as customers } from "../app/api/customers/route";
+import { GET as detail } from "../app/api/customers/[id]/route";
+import { schema } from "../lib/db";
+import { eq } from "drizzle-orm";
+test("缺少品牌和买家上下文的采集初判不覆盖正式分数与人工改判", async () => {
+  const { t, user, leadId } = await generationFixture();
+  await t.customers.update(leadId, { fitScore: 85, qualified: true, fitReason: "原正式评估", qualifiedBy: "user" });
+  await applyLeadReport(user.id, leadId, { product: "hotel linen", ai: false });
+  const lead = (await t.customers.get(leadId))!;
+  assert.equal(lead.fitScore, 85);
+  assert.equal(lead.qualified, true);
+  assert.equal(lead.fitReason, "原正式评估");
+});
+
+test("正式评估保留上下文和证据版本，看板与任务使用同一记录，后续评估不修改旧任务", async () => {
+  const f = await generationFixture();
+  process.env.LEAD_ENRICH = "off";
+  const saved = await draftPersonalized(f.user.id, f.leadId, f.campaignId, "autopilot", async m => JSON.stringify(mockEmailFromMessages(m)));
+  assert.ok(saved?.id);
+  const job = (await f.t.campaignJobs.find(eq(schema.campaignJobs.customerId, f.leadId)))!;
+  const a = (await f.t.leadAssessments.get(job.assessmentId!))!;
+  assert.equal(a.companyId, f.companyId);
+  assert.equal(a.product, "hotel linen");
+  assert.equal(a.threshold, 0);
+  assert.match(a.evidenceVersion, /^[a-f0-9]{64}$/);
+  assert.equal(a.score, job.score);
+  const board = await call(customers, "GET", "/api/customers", { cookie: f.user.cookie, query: { companyId: f.companyId } });
+  const customer = (board.json.customers as { id: string; fitScore: number; assessmentId: string }[]).find(c => c.id === f.leadId)!;
+  assert.equal(customer.fitScore, a.score);
+  assert.equal(customer.assessmentId, a.id);
+  assert.equal((await tenant((await createUser()).id).leadAssessments.list()).length, 0);
+  await assessCustomer(f.user.id, f.leadId, { companyId: f.companyId, product: "pet bowls", buyerTypes: ["retail"], threshold: 95, source: "manual" });
+  assert.deepEqual(await f.t.campaignJobs.get(job.id), job);
+  const current = (await boardAssessments(f.t, f.companyId)).get(f.leadId)!;
+  assert.match(current.label, /pet bowls.*95/);
+  assert.notEqual(current.assessmentId, a.id);
+  await f.t.customers.update(f.leadId, { qualifiedBy: "user", qualified: true, fitScore: 85, fitReason: "人工判断保留" });
+  const manual = (await assessCustomer(f.user.id, f.leadId, { companyId: f.companyId, product: "pet bowls", buyerTypes: ["retail"], threshold: 95, source: "manual" }))!.assessment;
+  const manualBoard = await call(customers, "GET", "/api/customers", { cookie: f.user.cookie, query: { companyId: f.companyId } });
+  const visible = (manualBoard.json.customers as { id: string; fitScore: number; qualified: boolean }[]).find(c => c.id === f.leadId)!;
+  assert.equal(visible.fitScore, manual.score, "展示同一份评估分，资格仍保留人工改判");
+  assert.equal(visible.qualified, true);
+  assert.equal((await f.t.customers.get(f.leadId))!.fitScore, 85, "不覆盖原来的人工记录");
+  const drawer = await call(detail, "GET", `/api/customers/${f.leadId}`, { cookie: f.user.cookie, params: { id: f.leadId }, query: { companyId: f.companyId } });
+  assert.equal((drawer.json.customer as { fitScore: number }).fitScore, manual.score, "详情抽屉也使用同一品牌上下文");
+  const history = drawer.json.assessments as Record<string, unknown>[];
+  assert.ok(history.length >= 3);
+  assert.equal("evidence" in history[0]!, false);
+});
+
+test("缺邮箱不降低正式公司匹配分；初判不能覆盖正式分和理由", async () => {
+  const f = await generationFixture();
+  const context = { companyId: f.companyId, product: "hotel linen", buyerTypes: ["hotel"], threshold: 70, source: "manual" };
+  const a = (await assessCustomer(f.user.id, f.leadId, context))!.assessment;
+  await f.t.customers.update(f.leadId, { email: "", phone: "" });
+  const b = (await assessCustomer(f.user.id, f.leadId, context))!.assessment;
+  assert.equal(b.score, a.score);
+  assert.equal(b.qualified, a.qualified);
+  await applyLeadReport(f.user.id, f.leadId, { ai: false });
+  assert.equal((await f.t.customers.get(f.leadId))!.fitScore, b.score);
+  assert.equal((await f.t.customers.get(f.leadId))!.fitReason, b.reason);
+});
+
+test("数据库兜底：正式评分不能越界、不能把别的租户的客户挂进本租户评估", async () => {
+  const f = await generationFixture();
+  const a = (await assessCustomer(f.user.id, f.leadId, { companyId: f.companyId, product: "hotel linen", buyerTypes: ["hotel"], threshold: 70, source: "manual" }))!.assessment;
+  await assert.rejects(f.t.leadAssessments.insert({ ...a, id: crypto.randomUUID(), score: 101 }));
+  const other = await generationFixture();
+  await assert.rejects(f.t.leadAssessments.insert({ ...a, id: crypto.randomUUID(), customerId: other.leadId }));
+  assert.equal(await f.t.leadAssessments.count(), 1);
+});
